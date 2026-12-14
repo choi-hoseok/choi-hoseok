@@ -24,7 +24,7 @@ Currently focused on **JVM AI ecosystem**, actively contributing to `LangChain4j
 ## AI Usage Embed
 ![Since](https://img.shields.io/badge/Tracking_since-2026--07--29-555?style=flat)
 
-[![Tokscale Stats](https://tokscale.ai/api/embed/choi-hoseok/svg?sort=cost&compact=1)](https://tokscale.ai/u/choi-hoseok)
+[![Tokscale Stats](https://tokscale.ai/api/embed/choi-hoseok/svg?sort=token&compact=1)](https://tokscale.ai/u/choi-hoseok)
 
 ## Tech I've Worked With
 | Area | Stack |
